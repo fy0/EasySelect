@@ -17,7 +17,7 @@
     "core-js": "^3.39.0",
     "element-ui": "^2.15.14",
     "vue": "^2.7.16",
-    "vue-i18n": "^8.28.2"
+    "vue-i18n": "^11.4.22"
   },
   "devDependencies": {
     "@vue/cli-plugin-babel": "^5.0.8",
